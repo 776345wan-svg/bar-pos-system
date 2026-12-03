@@ -2,8 +2,9 @@ import React, { useState } from 'react';
 import { createClient } from '@supabase/supabase-js';
 
 const supabase = createClient(
-  'https://klwymqptuzbkuzjqboei.supabase.co',
-  '请在这里填写你的Supabase公开密钥'
+  import.meta.env.VITE_SUPABASE_URL,
+  import.meta.env.VITE_SUPABASE_ANON_KEY
+);
 );
 
 export default function App() {
